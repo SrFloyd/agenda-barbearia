@@ -1,2 +1,2 @@
-// URL do Google Apps Script informado pelo proprietário.
-window.BARBOSA_AGENDA_URL = "https://script.google.com/macros/s/AKfycbysfNpT81_d_SV4miKrw7nh8GwobG389XF3coyTQfgPcsGyYWIcx5-lLAX9GPv2NCHu/exec";
+// URL do Google Apps Script
+window.BARBOSA_AGENDA_URL = "https://script.google.com/macros/s/AKfycbzCc08eKXUxNvcKwTDCLN1lPq_9yg7O49gf3oY8XSQMQh9DVLCn1ucsbAKASGFDJkn9/exec";
