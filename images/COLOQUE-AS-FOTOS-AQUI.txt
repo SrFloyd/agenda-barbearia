@@ -1,0 +1,1 @@
+Adicione aqui as fotos reais autorizadas dos cortes da Barbearia Barbosa. Depois atualize os espaços da galeria no index.html e a imagem hero-barber.jpg no CSS.
